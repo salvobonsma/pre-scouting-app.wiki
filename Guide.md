@@ -1,7 +1,23 @@
 # Events
+
 ## API Status
+
 # Event
+
+## Teams
 
 # Team
 
-# Overview
+## Statistics
+
+## Events
+
+## Matches
+
+## Past Seasons
+
+# Event Overview
+
+## Scouting
+
+## Overview by Team
