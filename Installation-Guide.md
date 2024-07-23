@@ -1,5 +1,5 @@
 [Railway (Trial/Paid)](#railway-trialpaid)
-* Very easy to set up.
+* Easy to set up.
 * Cloud hosted.
 * $5 free credit for a month.
 * Paid plan is very cheap.
