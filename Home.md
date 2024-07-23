@@ -3,4 +3,4 @@
 
 Install guide: 
 
-I recommend reading the entire wiki before using the app. If you will be working on scouting as a team, I would recommend showing your team members this wiki.
+I recommend reading the entire wiki before using this app. If you will be working on scouting as a team, I would recommend showing your team members this wiki.
