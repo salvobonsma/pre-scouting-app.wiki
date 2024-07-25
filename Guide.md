@@ -1,6 +1,5 @@
-The general idea of this app is to use already compiled data and you and your team's data to gain a better idea of what
-to expect before an event. This data can be very helpful for making decisions on what to spend time working on in the
-weeks preceding an event.
+This app helps you and your team use compiled data and your own analysis to gain insights before an event. This data
+can be very helpful for making decisions on what to spend time working on in the weeks preceding an event.
 
 A big consideration with this app is time constraints; it is important to have usable information as soon as possible.
 At any point while using the app, you can view the event and team overviews.
