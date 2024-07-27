@@ -11,4 +11,6 @@
 
 # Railway (Trial/Paid)
 
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/template/EphMDM?referralCode=rPJTqV)
+
 # Local (Development Environment) (Free)
