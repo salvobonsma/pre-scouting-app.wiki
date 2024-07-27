@@ -1,25 +1,48 @@
+# Use cases
 
+# Workflow
 
-# Events
+A standard workflow for using this app will depend on your time constraints; this is why you are able to view the event
+and team overviews at any time during your pre-scouting.
 
-## API Status
+## Threat grade
 
-# Event
+By default, the threat grade for a team is based on its total EPA, but this is supposed to be a starting point. You and
+your team should define what a threat to your team is and reflect that in each team's grading.
 
-## Teams
+## Standard Workflow
 
-# Team
+1. Start pre-scouting for a new event.
+2. Review each team's data, then update the threat grade and add a note if necessary.
+   1. Review the team's statistics.
+   2. Review the events the team attended this season.
+   3. Review the matches the team played this season.
+      1. Review the highest and lowest scouring matches.
+      2. Skim through the matches for anything interesting.
+   4. Review the team's previous seasons.
+   5. Update the threat grade and add a note if needed.
+   6. Mark the team as completed.
+3. Review the overview.
 
-## Statistics
+## Extended Workflow
 
-## Events
+This workflow is recommended for a team of people pre-scouting (unless you are insane)
 
-## Matches
+1. Start pre-scouting for a new event.
+2. Review each team's data, then update the threat grade and add a note if necessary.
+   1. Review the team's statistics.
+   2. Review the events the team attended this season.
+   3. Review the matches the team played this season.
+      1. Review the highest and lowest scouring matches.
+      2. Scout for each match the team attended. Write a note for the match if necessary. Then mark the match as
+         completed.
+   4. Review the team's previous seasons.
+   5. Update the threat grade and add a note if needed.
+   6. Mark the team as completed.
+3. Review the overview.
 
-## Past Seasons
+# Updating
 
-# Event Overview
+# Understanding the Overviews
 
-## Scouting
-
-## Overview by Team
+# Exporting
