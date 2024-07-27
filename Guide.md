@@ -65,7 +65,7 @@ Enter the name and search for the event you want to scout. Expect to wait a bit.
 
 You can find this on the event page.
 
-Updating the event data should take a around the same amount of time as scouting for a new event.
+Updating the event data should take around the same amount of time as scouting for a new event.
 
 Updating event data will update:
 
