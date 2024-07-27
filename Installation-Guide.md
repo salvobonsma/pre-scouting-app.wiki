@@ -62,3 +62,21 @@ If your first service runs into a build error, try waiting for the second servic
 service.
 
 # Local (Development Environment) (Free)
+
+Clone the repo.
+
+Create a `.env` file.
+
+```env
+TBA_KEY=""
+DATABASE_URL=""
+```
+
+Add your TBA API key and Postgresql database url in this file.
+
+Then run these:
+
+```shell
+npm install
+npm run dev
+```
