@@ -13,6 +13,9 @@
 
 ## Get a TBA API Key
 
+<img width="1792" alt="Screenshot 2024-07-27 at 1 03 04 PM" src="https://github.com/user-attachments/assets/dd41b702-3433-4a3a-8439-10bdb41558e8">
+<img width="1792" alt="Screenshot 2024-07-27 at 1 05 55 PM" src="https://github.com/user-attachments/assets/593e7fd8-80c3-47e9-bbc9-162e65b82bfa">
+
 ## Deploy app on Railway
 
 [![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/template/EphMDM?referralCode=rPJTqV)
