@@ -34,7 +34,7 @@ Click `Configure` on the first service and enter the TBA API key you generated e
 <img width="1792" alt="Update Config" src="https://github.com/user-attachments/assets/c95be76e-377f-4b79-9ab9-110ba9921151">
 Then click `Deploy`.
 
-You should reach a page that looks like this. Railway is now starting up the services needed for this app. This may take
+You should reach a page that looks like this. Railway is now starting up the services needed for the app. This may take
 a few minutes.
 <img width="1792" alt="Environment" src="https://github.com/user-attachments/assets/b70b17a7-7547-4c51-8900-632dfad66add">
 
@@ -50,5 +50,15 @@ Click on the first service and go to the `Settings` tab. Scroll down to Networki
 under `Public Networking`.
 <img width="1792" alt="Update Link" src="https://github.com/user-attachments/assets/29bb5c49-26d2-4b0a-8dbb-8f328e0c372f">
 Update the link and click update.
+
+## Railway Plan Info
+
+* [Info on the Free Trial](https://docs.railway.app/reference/pricing/free-trial)
+* [Info on the Paid Plans](https://docs.railway.app/reference/pricing/plans)
+
+## Errors
+
+If your first service runs into a build error, try waiting for the second service to deploy and redeploy the first
+service.
 
 # Local (Development Environment) (Free)
