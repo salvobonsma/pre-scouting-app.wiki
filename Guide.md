@@ -1,4 +1,18 @@
-# Use cases
+# Use case
+
+Pre-scouting is useful to gain a better idea of what to expect before an event. The data from pre-scouting can be
+helpful for making decisions on what to prioritize on in the weeks preceding an event.
+
+This app is designed for a use case where you and your team may:
+
+* Wants to add your own, team-specific, personalization.
+* Has flexible time constraint.
+* Wants to have a better understanding of the season or team's situation that you could not have from just skimming
+  through pages on TBA or Statbotics.
+* Prefers a one-app solution.
+
+It is also important to note that Pre-scouting app uses data from The Blue Alliance and Statbotics, and in some cases
+it may be easier and better to use those websites instead.
 
 # Workflow
 
