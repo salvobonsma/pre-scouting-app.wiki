@@ -5,9 +5,9 @@ helpful for making decisions on what to prioritize on in the weeks preceding an 
 
 This app is designed for a use case where you and your team may:
 
-* Wants to add your own, team-specific, personalization.
+* Want to add your own, team-specific, personalization.
 * Has flexible time constraint.
-* Wants to have a better understanding of the season or team's situation that you could not have from just skimming
+* Want to have a better understanding of the season or team's situation that you could not have from just skimming
   through pages on TBA or Statbotics.
 * Prefers a one-app solution.
 
