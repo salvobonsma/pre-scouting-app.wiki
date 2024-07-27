@@ -82,9 +82,35 @@ Updating event data will not overwrite:
 You should only have to update after the events for the week are over. You should not have to update an event more than
 three times per day. Updating too much will add an unnecessary load to TBA and Statbotics APIs.
 
-# Understanding the Overview
+# Event Overview
+
+Each chart contains every team attending the event along with a metric. By default, the sorting is sorted by the table's
+default soring. This is useful for finding trends such as disparities in EPAs, winrate, and world rank.
+
+The threat grades chart helps to see how each threat grade is distributed between the teams. The goal is to have each
+grade have somewhat the same number of teams.
+
+The `Sort by` option is helpful for finding correlation between two metrics. For example, if you sort by `Winrate` and
+the `Total EPA` is more or less rising, that tells you that a higher total EPA correlates with winrate. Another
+example, if you sort by `Total EPA` and the `Endgame EPA` is more or less not increasing or deceasing, that tells you
+that a higher endgame EPA
+does not correlate much with Total EPA. In the latter example, this means that other teams have had not much success in
+achieving a higher total EPA by increasing their endgame EPA. This can be helpful for prioritization, because if your
+team has higher total EPA as a goal, adding a climbing mechanism may not need to be a high priority.
+
+## Scouting Overview
+
+These charts only show up once you scout for at least five matches.
+
+There is a chart for each field in the match scouting menu.
+
+Make sure to consider what teams you did and did not match scouting for before you use the data in this section.
+
+## Team Overviews
+
+**!!! Some columns will not be visitable by default for both the team and match tables. !!!**
 
 # Exporting
 
-Currently not supported yet. Expect this soon.
+Currently not supported yet. Expect this feature soon.
 
