@@ -11,7 +11,7 @@ This app is designed for a use case where you and your team may:
   through pages on TBA or Statbotics.
 * Prefers a one-app solution.
 
-It is also important to note that Pre-scouting app uses data from The Blue Alliance and Statbotics, and in some cases
+It is important to note that Pre-scouting app uses data from The Blue Alliance and Statbotics, and in some cases
 it may be easier and better to use those websites instead.
 
 # Workflow
