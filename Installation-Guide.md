@@ -51,15 +51,19 @@ under `Public Networking`.
 <img width="1792" alt="Update Link" src="https://github.com/user-attachments/assets/29bb5c49-26d2-4b0a-8dbb-8f328e0c372f">
 Update the link and click update.
 
-## Railway Plan Info
-
-* [Info on the Free Trial](https://docs.railway.app/reference/pricing/free-trial)
-* [Info on the Paid Plans](https://docs.railway.app/reference/pricing/plans)
-
 ## Errors
 
 If your first service runs into a build error, try waiting for the second service to deploy and redeploy the first
 service.
+
+## Updating
+
+Updating the app is currently not supported. I do not recommend updating at all even if Railway suggests it.
+
+## Railway Plan Info
+
+* [Info on the Free Trial](https://docs.railway.app/reference/pricing/free-trial)
+* [Info on the Paid Plans](https://docs.railway.app/reference/pricing/plans)
 
 # Local (Development Environment) (Free)
 
