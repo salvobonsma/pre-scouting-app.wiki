@@ -112,5 +112,9 @@ Make sure to consider what teams you did and did not match scouting for before y
 
 # Exporting
 
-Currently not supported yet. Expect this feature soon.
+Currently exporting to CSV is only supported. Support for exporting to PDF will be available soon.
+
+## Exporting to CSV
+
+
 
