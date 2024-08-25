@@ -116,5 +116,11 @@ Currently exporting to CSV is only supported. Support for exporting to PDF will 
 
 ## Exporting to CSV
 
+CSV is a format for storing data on a table. Every spreadsheet software supports it.
 
+Exporting as a CSV will download a zip folder with these files:
 
+* `team-scouting.csv` - Scouting data for the teams in the event.
+* `match-scouting.csv` - Scouting data for all the matches each team in the event has attended this season.
+* `team-events.csv` - Event data for all the events each team in the event has attended this season.
+* `team-previous-seasons.csv` - Season data for all the previous seasons each team in the event has attended.
