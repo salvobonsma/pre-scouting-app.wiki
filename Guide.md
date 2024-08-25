@@ -116,7 +116,7 @@ Currently exporting to CSV is only supported. Support for exporting to PDF will 
 
 ## Exporting to CSV
 
-CSV is a format for storing data on a table. Every spreadsheet software supports it.
+CSV is a format for storing data on a spreadsheet. Every spreadsheet software supports it.
 
 Exporting as a CSV will download a zip folder with these files:
 
