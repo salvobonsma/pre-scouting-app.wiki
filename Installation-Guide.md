@@ -3,11 +3,14 @@
 * Cloud hosted.
 * $5 free credit for a month.
 * Paid plan is very cheap.
+* Your entire team can access pre-scouting-app anywhere, anytime.
 
 [Local (Development Environment) (Free)](#local-development-environment-free)
 * Primarily for development.
 * Locally hosted.
 * Free.
+* Little documentation.
+* Harder to run and maintain.
 
 # Railway (Trial/Paid)
 
